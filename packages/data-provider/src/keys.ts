@@ -361,6 +361,7 @@ export enum MutationKeys {
   convoSeen = 'convoSeen',
   convoUnread = 'convoUnread',
   connectIntegration = 'connectIntegration',
+  setIntegrationDefault = 'setIntegrationDefault',
   disconnectIntegration = 'disconnectIntegration',
   connectPullRequestAccount = 'connectPullRequestAccount',
   disconnectPullRequestAccount = 'disconnectPullRequestAccount',
